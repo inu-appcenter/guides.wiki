@@ -1,3 +1,3 @@
-## 목차
+## 바로가기
 
-- [ㅁ](ㅁㅁ)
+- [GitBook](https://inu-appcenter.gitbook.io/guides/)
